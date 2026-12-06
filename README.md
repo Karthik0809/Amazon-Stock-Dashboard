@@ -1,5 +1,7 @@
 # AMZN Stock Forecasting & Analytics Dashboard
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/Amazon-Stock-Dashboard)](https://www.versyka.com/model-retirements#badge)
+
 > A rigorous ML benchmarking study on a real equity time series — not another "run LSTM on closing prices" project. Four models compared with walk-forward validation across three tickers, SHAP interpretability, MLflow experiment tracking, and statistically validated signal backtests.
 
 <p align="center">
